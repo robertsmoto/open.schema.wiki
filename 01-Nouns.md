@@ -1,0 +1,1 @@
+Describe base noun.
